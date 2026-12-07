@@ -9,16 +9,6 @@ from google import genai
 from google.genai import types
 from PIL import Image
 from pydantic import BaseModel, Field
-from telegram import InlineKeyboardButton, InlineKeyboardMarkup, Update
-from telegram.ext import (
-    Application,
-    CallbackQueryHandler,
-    CommandHandler,
-    ContextTypes,
-    MessageHandler,
-    filters,
-)
-
 from quiz_stats import get_user_stats, init_db, record_answer
 
 matplotlib.use("Agg")
